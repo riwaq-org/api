@@ -14,6 +14,14 @@ from zaouiya.bases import *
 import zaouiya.seeding.generators as gen
 
 
+class DegreeProgramFactory(ModelFactory[DegreeProgramBase]):
+    academicLevels = None   # pyright: ignore[reportUnannotatedClassAttribute]
+    semesters = None        # pyright: ignore[reportUnannotatedClassAttribute]
+
+
+# ----------- PEDAGOGICAL STRUCTURE -----------
+
+
 class _Buildable(Protocol):
     @classmethod
     def from_cfg(cls, index: int, cfg: dict[str, int]) -> Model: ...
@@ -86,3 +94,9 @@ class AcademicLevelFactory(HierarchicalMixin[AcademicLevelBase]):
                 start=1
             )
         ]
+
+
+# ----------- ACADEMIC STRUCTURE -----------
+
+
+

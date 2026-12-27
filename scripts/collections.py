@@ -2,7 +2,7 @@
 from pydantic import BaseModel
 
 from zaouiya.seeding.hardcoded import DEGREE_PROGRAMS
-from zaouiya.seeding.factories import AcademicLevelFactory
+from zaouiya.seeding.factories import AcademicLevelFactory, DegreeProgramFactory
 
 import json
 
@@ -15,10 +15,15 @@ with open("collections/degree_programs.json", "w") as f:
                 "aggregated": False,
                 "aggregatedBy": None,
             },
-            "data": DEGREE_PROGRAMS,
+            "data": [
+                DegreeProgramFactory.build(**dp_data, factory_use_construct=False)
+                for dp_data in DEGREE_PROGRAMS
+            ],
         },
         f,
         indent=2,
+        ensure_ascii=False,
+        default=lambda o: o.model_dump() if isinstance(o, BaseModel) else str(o)  # pyright: ignore[reportAny]
     )
 
 

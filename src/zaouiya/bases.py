@@ -33,12 +33,21 @@ class DegreeProgramBase(SQLModel):
     acronyme: str
     cycle: str
 
+    academicLevels: list[AcademicLevelBase] | None
+    semesters: list[SemesterBase] | None
+
 
 # -------------- ACADEMIC STRUCTURE --------------
+
+class SemesterBase(SQLModel):
+    number: int
+
+    courses: list[SemesterCoursesBase]
 
 
 class CourseBase(SQLModel):
     name: str
+    acronyme: str
 
 
 class SemesterCoursesBase(SQLModel):
@@ -54,10 +63,7 @@ class SemesterCoursesBase(SQLModel):
     course: CourseBase
 
 
-class SemesterBase(SQLModel):
-    number: int
-
-    courses: list[SemesterCoursesBase]
+# -------------- TEACHING STRUCTURE --------------
 
 
 class CourseTeacherBase(SQLModel):

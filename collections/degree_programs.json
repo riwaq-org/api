@@ -8,12 +8,16 @@
     {
       "name": "SCIENCES ET TECHNOLOGIES",
       "acronyme": "ST",
-      "cycle": "Licence"
+      "cycle": "Licence",
+      "academicLevels": null,
+      "semesters": null
     },
     {
       "name": "Intelligence Artificiel Applique",
       "acronyme": "I2A",
-      "cycle": "Master"
+      "cycle": "Master",
+      "academicLevels": null,
+      "semesters": null
     }
   ]
 }
