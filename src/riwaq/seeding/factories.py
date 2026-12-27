@@ -1,5 +1,5 @@
 
-from zaouiya.seeding.hardcoded import PEDAGOGICAL_STRUCTURE_CFG
+from riwaq.seeding.hardcoded import PEDAGOGICAL_STRUCTURE_CFG
 
 from typing import ClassVar, Protocol
 
@@ -9,9 +9,9 @@ from polyfactory import Use
 
 from polyfactory.fields import PostGenerated
 
-from zaouiya.bases import *
+from riwaq.bases import *
 
-import zaouiya.seeding.generators as gen
+import riwaq.seeding.generators as gen
 
 
 class DegreeProgramFactory(ModelFactory[DegreeProgramBase]):

@@ -3,7 +3,7 @@ import random
 
 from typing import Any
 
-from zaouiya.seeding.hardcoded import DEGREE_PROGRAMS, PEDAGOGICAL_STRUCTURE_CFG
+from riwaq.seeding.hardcoded import DEGREE_PROGRAMS, PEDAGOGICAL_STRUCTURE_CFG
 
 import faker
 

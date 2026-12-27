@@ -1,5 +1,5 @@
 
-from zaouiya.bases import Model, DegreeProgramBase
+from riwaq.bases import Model, DegreeProgramBase
 
 DEGREE_PROGRAMS = [
     {

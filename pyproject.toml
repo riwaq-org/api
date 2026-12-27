@@ -1,7 +1,7 @@
 [project]
-name = "zaouiya"
+name = "riawaq-api"
 version = "0.1.0"
-description = "API endpoints for data and workloads shared accross zaouiya projects "
+description = "API endpoints for data and workloads shared accross riwaq projects"
 readme = "README.md"
 authors = [
     { name = "Azsu-rae", email = "aitameurmedilyas@gmail.com" }
@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.scripts]
-zaouiya-api = "zaouiya:main"
+riwaq-api = "riwaq:main"
 
 [build-system]
 requires = ["uv_build>=0.12.9,<0.13.0"]

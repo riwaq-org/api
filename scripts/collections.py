@@ -1,8 +1,8 @@
 
 from pydantic import BaseModel
 
-from zaouiya.seeding.hardcoded import DEGREE_PROGRAMS
-from zaouiya.seeding.factories import AcademicLevelFactory, DegreeProgramFactory
+from riwaq.seeding.hardcoded import DEGREE_PROGRAMS
+from riwaq.seeding.factories import AcademicLevelFactory, DegreeProgramFactory
 
 import json
 

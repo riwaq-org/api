@@ -1,6 +1,6 @@
 
-from zaouiya.bases import *
-from zaouiya.seeding.factories import *
-from zaouiya.seeding.hardcoded import *
+from riwaq.bases import *
+from riwaq.seeding.factories import *
+from riwaq.seeding.hardcoded import *
 
 print("Imports are done!")

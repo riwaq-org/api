@@ -2,7 +2,7 @@
 
 from pydantic import BaseModel
 
-from zaouiya.bases import Model
+from riwaq.bases import Model
 
 class Aggregator(BaseModel):
     model: str
