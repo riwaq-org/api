@@ -11,8 +11,8 @@ class StudentBase(SQLModel):
 
 
 class GroupBase(SQLModel):
-
     number: int
+
     students: list[StudentBase]
 
 
@@ -28,21 +28,32 @@ class AcademicLevelBase(SQLModel):
     sections: list[SectionBase]
 
 
+# -------------- ACADEMIA STRUCTURE --------------
+
+
+class UniversityBase(SQLModel):
+    name: str
+
+
+class OrganizationalUnitBase(SQLModel):
+    kind: str
+
+    universities: list[UniversityBase]
+
+
+class DomaineBase(SQLModel):
+    name: str
+
+
+class DomainCoverageBase(SQLModel):
+    organizationalUnit: OrganizationalUnitBase
+    domain: DomaineBase
+
+
 class DegreeProgramBase(SQLModel):
     name: str
     acronyme: str
     cycle: str
-
-    academicLevels: list[AcademicLevelBase] | None
-    semesters: list[SemesterBase] | None
-
-
-# -------------- ACADEMIC STRUCTURE --------------
-
-class SemesterBase(SQLModel):
-    number: int
-
-    courses: list[SemesterCoursesBase]
 
 
 class CourseBase(SQLModel):
@@ -50,31 +61,40 @@ class CourseBase(SQLModel):
     acronyme: str
 
 
-class SemesterCoursesBase(SQLModel):
-
-    hasTD: bool
-    hasTP: bool
-
-    numTD: int
-    numTP: int
-
+class CourseOfferingBase(SQLModel):
+    num_td: int
+    num_tp: int
     coef: int
 
+    semester: SemesterBase
     course: CourseBase
+
+
+class SemesterBase(SQLModel):
+    number: int
+
+    courses: list[CourseOfferingBase]
+
+
+class ProgramOfferingBase(SQLModel):
+    degreeProgram: DegreeProgramBase
+    domainCoverage: DomainCoverageBase
+
+    semesters: list[SemesterBase]
 
 
 # -------------- TEACHING STRUCTURE --------------
 
 
 class CourseTeacherBase(SQLModel):
-    course: CourseBase
+    course: CourseOfferingBase
     section: SectionBase
 
 
 class CourseAssistantBase(SQLModel):
     role: str
 
-    course: CourseBase
+    course: CourseOfferingBase
     group: GroupBase
 
 
@@ -84,7 +104,7 @@ class ProfessorBase(SQLModel):
     email: str
     phoneNumber: str
 
-    teacherCourses: list[CourseTeacherBase]
+    teachingCourses: list[CourseTeacherBase]
     assistingCourses: list[CourseAssistantBase]
 
 
@@ -92,10 +112,17 @@ type Model = ( StudentBase
               | GroupBase
               | SectionBase
               | AcademicLevelBase
+              | UniversityBase
+              | OrganizationalUnitBase
+              | DegreeProgramBase
+              | DomaineBase
+              | CourseBase
+              | DomainCoverageBase
               | DegreeProgramBase
               | CourseBase
+              | CourseOfferingBase
               | SemesterBase
-              | SemesterCoursesBase
-              | ProfessorBase
+              | ProgramOfferingBase
               | CourseTeacherBase
-              | CourseAssistantBase )
+              | CourseAssistantBase
+              | ProfessorBase )

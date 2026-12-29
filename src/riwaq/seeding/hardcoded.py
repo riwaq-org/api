@@ -1,6 +1,12 @@
 
 from riwaq.bases import Model, DegreeProgramBase
 
+UNIVERSITIES = [
+    {
+        "name": "Université M'Hamed Bougara de Boumerdès",
+    }
+]
+
 DEGREE_PROGRAMS = [
     {
         "name": "SCIENCES ET TECHNOLOGIES",
