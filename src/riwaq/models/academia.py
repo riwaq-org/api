@@ -1,9 +1,7 @@
 
 from sqlmodel import SQLModel
 
-from .curriculum_structure import *
-
-# -------------- ACADEMIA STRUCTURE --------------
+from .curriculum import *
 
 
 class UniversityBase(SQLModel):
