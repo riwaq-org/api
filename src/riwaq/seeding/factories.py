@@ -95,8 +95,3 @@ class AcademicLevelFactory(HierarchicalMixin[AcademicLevelBase]):
             )
         ]
 
-
-# ----------- ACADEMIC STRUCTURE -----------
-
-
-

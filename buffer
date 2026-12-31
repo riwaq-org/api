@@ -1,0 +1,626 @@
+{
+  "university": {
+    "name": "Université M'Hamed Bougara de Boumerdès",
+    "code": "UMBB"
+  },
+  "cycle": "licence",
+  "source": "https://www.univ-boumerdes.dz/Formation.html#verticalTab4",
+  "retrieved": "2026-12-27",
+  "faculties": [
+    {
+      "name": "Faculté des Sciences",
+      "code": "FS",
+      "domains": [
+        {
+          "name": "Sciences de la Matière",
+          "code": "SM",
+          "fields": [
+            {
+              "name": "Physique",
+              "specialties": [
+                {
+                  "name": "Physique des Matériaux",
+                  "type": "academic"
+                },
+                {
+                  "name": "Physique des Rayonnements",
+                  "type": "academic"
+                },
+                {
+                  "name": "Physique Energétique",
+                  "type": "academic"
+                },
+                {
+                  "name": "Physique Fondamentale",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Chimie",
+              "specialties": [
+                {
+                  "name": "Chimie des Matériaux",
+                  "type": "academic"
+                },
+                {
+                  "name": "Chimie Organique",
+                  "type": "academic"
+                },
+                {
+                  "name": "Chimie Analytique",
+                  "type": "academic"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mathématiques et Informatique",
+          "code": "MI",
+          "fields": [
+            {
+              "name": "Mathématiques",
+              "specialties": [
+                {
+                  "name": "Mathématiques",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Informatique",
+              "specialties": [
+                {
+                  "name": "Ingénierie des Systèmes d’Information et du Logiciels",
+                  "type": "academic"
+                },
+                {
+                  "name": "Systèmes Informatiques",
+                  "type": "academic"
+                },
+                {
+                  "name": "Développement Web et Infographie",
+                  "type": "professional",
+                  "national_recruitment": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sciences de la Nature et de la Vie",
+          "code": "SNV",
+          "fields": [
+            {
+              "name": "Sciences Agronomiques",
+              "specialties": [
+                {
+                  "name": "Protection des Végétaux",
+                  "type": "academic"
+                },
+                {
+                  "name": "Production Végétale",
+                  "type": "academic"
+                },
+                {
+                  "name": "Production Animale",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Biotechnologie",
+              "specialties": [
+                {
+                  "name": "Biotechnologie et Santé",
+                  "type": "academic"
+                },
+                {
+                  "name": "Biotechnologie Microbienne",
+                  "type": "academic"
+                },
+                {
+                  "name": "Biotechnologie Végétale et Amélioration",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Sciences Alimentaires",
+              "specialties": [
+                {
+                  "name": "Technologie Agroalimentaire et Contrôle de Qualité",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Sciences Biologiques",
+              "specialties": [
+                {
+                  "name": "Biochimie",
+                  "type": "academic"
+                },
+                {
+                  "name": "Biologie des Organismes",
+                  "type": "academic"
+                },
+                {
+                  "name": "Biologie et Physiologie Animale",
+                  "type": "academic"
+                },
+                {
+                  "name": "Biologie Moléculaire",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Ecologie et Environnement",
+              "specialties": [
+                {
+                  "name": "Agro-Ecologie",
+                  "type": "academic"
+                },
+                {
+                  "name": "Ecologie et Environnement",
+                  "type": "academic"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sciences et Techniques des Activités Physiques et Sportives",
+          "code": "STAPS",
+          "fields": [
+            {
+              "name": "Activité Physique et Sportive Educative",
+              "specialties": []
+            },
+            {
+              "name": "Entrainement Sportif",
+              "specialties": [
+                {
+                  "name": "Entrainement Sportif Compétitif",
+                  "type": "academic"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Faculté de Technologie",
+      "code": "FT",
+      "domains": [
+        {
+          "name": "Sciences et Technologies",
+          "code": "ST",
+          "fields": [
+            {
+              "name": "Automatique",
+              "specialties": [
+                {
+                  "name": "Automatique",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Electronique",
+              "specialties": [
+                {
+                  "name": "Electronique",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Electrotechnique",
+              "specialties": [
+                {
+                  "name": "Electrotechnique",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Génie Mécanique",
+              "specialties": [
+                {
+                  "name": "Construction Mécanique",
+                  "type": "academic"
+                },
+                {
+                  "name": "Energétique",
+                  "type": "academic"
+                },
+                {
+                  "name": "Génie des Matériaux",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Génie Civil",
+              "specialties": [
+                {
+                  "name": "Génie Civil",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Génie Industriel",
+              "specialties": [
+                {
+                  "name": "Génie Industriel",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Génie des Procédés",
+              "specialties": [
+                {
+                  "name": "Génie des Procédés",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Electromécanique",
+              "specialties": [
+                {
+                  "name": "Electromécanique",
+                  "type": "academic"
+                },
+                {
+                  "name": "Maintenance Industrielle",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Hygiène et Sécurité Industrielle",
+              "specialties": [
+                {
+                  "name": "Hygiène et Sécurité Industrielle",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Génie Biomédical",
+              "specialties": [
+                {
+                  "name": "Génie Biomédical",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Télécommunications",
+              "specialties": [
+                {
+                  "name": "Télécommunications",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Génie Climatique",
+              "specialties": [
+                {
+                  "name": "Génie Climatique",
+                  "type": "academic"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Faculté des Hydrocarbures et de la Chimie",
+      "code": "FHC",
+      "domains": [
+        {
+          "name": "Sciences et Technologies",
+          "code": "ST",
+          "fields": [
+            {
+              "name": "Hydrocarbures",
+              "national_recruitment": true,
+              "specialties": [
+                {
+                  "name": "Mécanique des Unités Pétrochimiques",
+                  "type": "academic",
+                  "group": "Génie Mécanique"
+                },
+                {
+                  "name": "Mécanique des Chantiers Pétroliers",
+                  "type": "academic",
+                  "group": "Génie Mécanique"
+                },
+                {
+                  "name": "Transport des Hydrocarbures",
+                  "type": "academic",
+                  "group": "Génie Mécanique"
+                },
+                {
+                  "name": "Géophysique Sismique",
+                  "type": "academic",
+                  "group": "Géophysique"
+                },
+                {
+                  "name": "Production des Hydrocarbures",
+                  "type": "academic",
+                  "group": "Génie Pétrolier"
+                },
+                {
+                  "name": "Forage des Puits d’Hydrocarbures",
+                  "type": "academic",
+                  "group": "Génie Pétrolier"
+                },
+                {
+                  "name": "Ressources Minérales et Energétiques",
+                  "type": "academic",
+                  "group": "Géosciences Appliquées"
+                },
+                {
+                  "name": "Economie Pétrolière",
+                  "type": "academic",
+                  "group": "Economie des Hydrocarbures"
+                },
+                {
+                  "name": "Commande Automatique",
+                  "type": "academic",
+                  "group": "Automatisation des Procédés Industriels"
+                },
+                {
+                  "name": "Electricité Industrielle",
+                  "type": "academic",
+                  "group": "Génie Electrique"
+                },
+                {
+                  "name": "Technologies et Traitement du Pétrole et du Gaz",
+                  "type": "academic",
+                  "group": "Génie des Procédés"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Faculté des Sciences Economiques, Commerciales et des Sciences de Gestion",
+      "code": "FSECSG",
+      "domains": [
+        {
+          "name": "Sciences Economiques, de Gestion et Commerciales",
+          "code": "SEGC",
+          "fields": [
+            {
+              "name": "Sciences Commerciales",
+              "specialties": [
+                {
+                  "name": "Marketing",
+                  "type": "academic"
+                },
+                {
+                  "name": "Marketing des Services",
+                  "type": "academic"
+                },
+                {
+                  "name": "Commerce International et Logistique",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Sciences de Gestion",
+              "specialties": [
+                {
+                  "name": "Entreprenariat",
+                  "type": "academic"
+                },
+                {
+                  "name": "Management",
+                  "type": "academic"
+                },
+                {
+                  "name": "Management Financier",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Sciences Economiques",
+              "specialties": [
+                {
+                  "name": "Economie Quantitative",
+                  "type": "academic"
+                },
+                {
+                  "name": "Economie Monétaire et Bancaire",
+                  "type": "academic"
+                },
+                {
+                  "name": "Economie et Gestion des Entreprises",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Sciences Financières et Comptabilité",
+              "specialties": [
+                {
+                  "name": "Comptabilité et Finance",
+                  "type": "academic"
+                },
+                {
+                  "name": "Comptabilité et Fiscalité",
+                  "type": "academic"
+                },
+                {
+                  "name": "Finance des Banques et des Assurances",
+                  "type": "academic"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Faculté de Droit et des Sciences Politiques",
+      "code": "FDSP",
+      "domains": [
+        {
+          "name": "Droit et Sciences Politiques",
+          "code": "DSP",
+          "fields": [
+            {
+              "name": "Droit",
+              "specialties": [
+                {
+                  "name": "Droit Public",
+                  "type": "academic"
+                },
+                {
+                  "name": "Droit Privé",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Sciences Politiques",
+              "specialties": [
+                {
+                  "name": "Relations Internationales",
+                  "type": "academic"
+                },
+                {
+                  "name": "Organisations Politiques et Administratives",
+                  "type": "academic"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Faculté des Lettres et des Langues",
+      "code": "FLL",
+      "domains": [
+        {
+          "name": "Langue et Littérature Arabes",
+          "code": "LLA",
+          "fields": [
+            {
+              "name": "Etudes Critiques",
+              "specialties": [
+                {
+                  "name": "Critique et Méthodes",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Etudes Linguistiques",
+              "specialties": [
+                {
+                  "name": "Linguistique Générale",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Etudes Littéraires",
+              "specialties": [
+                {
+                  "name": "Littérature Arabe",
+                  "type": "academic"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Lettres et Langues Etrangères",
+          "code": "LLE",
+          "fields": [
+            {
+              "name": "Langue Anglaise",
+              "specialties": [
+                {
+                  "name": "Langue Anglaise",
+                  "type": "academic"
+                }
+              ]
+            },
+            {
+              "name": "Langue Française",
+              "specialties": [
+                {
+                  "name": "Langue Française",
+                  "type": "academic"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Institut de Génie Electrique et Electronique",
+      "code": "IGEE",
+      "domains": [
+        {
+          "name": "Sciences et Technologies",
+          "code": "ST",
+          "fields": [
+            {
+              "name": "Electronique",
+              "national_recruitment": true,
+              "specialties": [
+                {
+                  "name": "Ingénierie Electrique et Electronique",
+                  "type": "academic"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Institut des Sciences et Techniques Appliquées",
+      "code": "ISTA",
+      "domains": [
+        {
+          "name": "Sciences et Technologies",
+          "code": "ST",
+          "fields": [
+            {
+              "name": "Optique et Mécanique de Précision",
+              "national_recruitment": true,
+              "specialties": [
+                {
+                  "name": "Mesures, Métrologie et Qualité",
+                  "type": "professional"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
