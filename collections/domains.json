@@ -1,0 +1,1354 @@
+{
+  "meta": {
+    "collectionName": "domains"
+  },
+  "data": [
+    {
+      "name": "Sciences de la Matière",
+      "acronyme": "SM",
+      "filieres": [
+        {
+          "name": "Physique",
+          "degreePrograms": [
+            {
+              "name": "Physique des Matériaux",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Physique des Rayonnements",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Physique Energétique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Physique Fondamentale",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Dynamique des Fluides et Energétique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Physique de la Matière Condensée",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Physique des Matériaux",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Physique des Rayonnements",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Physique Energétique et Energies Renouvelables",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Physique Energétique et Energies Renouvelables : Gaz et Transferts",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Chimie",
+          "degreePrograms": [
+            {
+              "name": "Chimie des Matériaux",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Chimie Organique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Chimie Analytique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Chimie de l’Eau",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Chimie de l’Environnement",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Chimie des Matériaux",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Chimie Inorganique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Chimie Analytique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Chimie Organique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mathématiques et Informatique",
+      "acronyme": "MI",
+      "filieres": [
+        {
+          "name": "Mathématiques",
+          "degreePrograms": [
+            {
+              "name": "Mathématiques",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Analyse Mathématique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Informatique",
+          "degreePrograms": [
+            {
+              "name": "Ingénierie des Systèmes d’Information et du Logiciel",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Systèmes Informatiques",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Développement Web et Infographie",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "professional"
+            },
+            {
+              "name": "Ingénierie du Logiciel et Traitement de l’Information",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Systèmes d’Information Répartis",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "professional"
+            },
+            {
+              "name": "Technologie de l’Information",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "professional"
+            }
+          ]
+        },
+        {
+          "name": "Mathématiques Appliquées",
+          "degreePrograms": [
+            {
+              "name": "Mathématiques Financières",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Modélisation Stochastique et Statistique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Recherche Opérationnelle : Optimisation et Management Stratégique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sciences de la Nature et de la Vie",
+      "acronyme": "SNV",
+      "filieres": [
+        {
+          "name": "Sciences Agronomiques",
+          "degreePrograms": [
+            {
+              "name": "Protection des Végétaux",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Production Végétale",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Production Animale",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Phytopharmacie et Protection des Végétaux",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Production et Nutrition Animale",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Production Végétale",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Phytopathologie",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Biotechnologie",
+          "degreePrograms": [
+            {
+              "name": "Biotechnologie et Santé",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Biotechnologie Microbienne",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Biotechnologie Végétale et Amélioration",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Biotechnologie et Pathologie Moléculaire",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Biotechnologie Microbienne",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Biotechnologie Végétale",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Sciences Alimentaires",
+          "degreePrograms": [
+            {
+              "name": "Technologie Agroalimentaire et Contrôle de Qualité",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Nutrition et Sciences des Aliments",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Sciences Biologiques",
+          "degreePrograms": [
+            {
+              "name": "Biochimie",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Biologie des Organismes",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Biologie et Physiologie Animale",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Biologie Moléculaire",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Biochimie Appliquée",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Biologie des Populations et des Organismes",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Génétique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Physiologie Cellulaire et Physiopathologie",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Ecologie et Environnement",
+          "degreePrograms": [
+            {
+              "name": "Agro-Ecologie",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Ecologie et Environnement",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Agroenvironnement et Bio-Indicateurs",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Biodiversité et Environnement",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sciences et Techniques des Activités Physiques et Sportives",
+      "acronyme": "STAPS",
+      "filieres": [
+        {
+          "name": "Activité Physique et Sportive Educative",
+          "degreePrograms": [
+            {
+              "name": "Activité Physique et Sportive Scolaire",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Entrainement Sportif",
+          "degreePrograms": [
+            {
+              "name": "Entrainement Sportif Compétitif",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Entrainement Sportif d’Elite",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sciences et Technologies",
+      "acronyme": "ST",
+      "filieres": [
+        {
+          "name": "Automatique",
+          "degreePrograms": [
+            {
+              "name": "Automatique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Automatique et Informatique Industrielle",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Automatique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Electronique",
+          "degreePrograms": [
+            {
+              "name": "Electronique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Ingénierie Electrique et Electronique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Electronique des Systèmes Embarqués",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Ingénierie Informatique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Electrotechnique",
+          "degreePrograms": [
+            {
+              "name": "Electrotechnique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Machines Electriques",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Electrotechnique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Génie Mécanique",
+          "degreePrograms": [
+            {
+              "name": "Construction Mécanique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Energétique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Génie des Matériaux",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Construction Mécanique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Energétique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Fabrication Mécanique et Productique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Génie des Matériaux",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Installations Energétiques et Turbomachines",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Ouvrages Chaudronnés et Piping",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "professional"
+            },
+            {
+              "name": "Ouvrages Métalliques et Chaudronnés",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "professional"
+            }
+          ]
+        },
+        {
+          "name": "Génie Civil",
+          "degreePrograms": [
+            {
+              "name": "Génie Civil",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Géotechnique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Matériaux en Génie Civil",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Structures",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Structures et Constructions",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "professional"
+            }
+          ]
+        },
+        {
+          "name": "Génie Industriel",
+          "degreePrograms": [
+            {
+              "name": "Génie Industriel",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Génie Industriel",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Génie des Procédés",
+          "degreePrograms": [
+            {
+              "name": "Génie des Procédés",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Génie Alimentaire",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Génie Chimique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Génie des Polymères",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Génie des Procédés des Matériaux",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Electromécanique",
+          "degreePrograms": [
+            {
+              "name": "Electromécanique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Maintenance Industrielle",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Electromécanique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Maintenance Industrielle",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Mécatronique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Hygiène et Sécurité Industrielle",
+          "degreePrograms": [
+            {
+              "name": "Hygiène et Sécurité Industrielle",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Hygiène et Sécurité Industrielle",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Génie Biomédical",
+          "degreePrograms": [
+            {
+              "name": "Génie Biomédical",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Instrumentation Biomédicale",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Télécommunications",
+          "degreePrograms": [
+            {
+              "name": "Télécommunications",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Réseaux et Télécommunications",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Télécommunications",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Génie Climatique",
+          "degreePrograms": [
+            {
+              "name": "Génie Climatique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Hydrocarbures",
+          "degreePrograms": [
+            {
+              "name": "Mécanique des Unités Pétrochimiques",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Mécanique des Chantiers Pétroliers",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Transport des Hydrocarbures",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Géophysique Sismique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Production des Hydrocarbures",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Forage des Puits d’Hydrocarbures",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Ressources Minérales et Energétiques",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Economie Pétrolière",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Commande Automatique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Electricité Industrielle",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Technologies et Traitement du Pétrole et du Gaz",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Transport et Distribution des Hydrocarbures",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Mécanique des Chantiers Pétroliers",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Mécanique des Unités Pétrochimiques",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Géologie Pétrolière",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Géophysique Pétrolière",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Economie des Hydrocarbures",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Production des Hydrocarbures",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Forage des Puits",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Commande Automatique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Electricité Industrielle",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Raffinage",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Technologie de la Pétrochimie",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Instrumentation dans l’Industrie Pétrochimique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Hygiène Sécurité Environnement",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Optique et Mécanique de Précision",
+          "degreePrograms": [
+            {
+              "name": "Mesures, Métrologie et Qualité",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "professional"
+            }
+          ]
+        },
+        {
+          "name": "Sciences et Génie de l’Environnement",
+          "degreePrograms": [
+            {
+              "name": "Génie de l’Environnement",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Génie des Procédés de l’Environnement",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Ingénierie et Gestion de l’Eau",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Energies Renouvelables",
+          "degreePrograms": [
+            {
+              "name": "Energies Renouvelables en Mécanique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sciences Economiques, de Gestion et Commerciales",
+      "acronyme": "SEGC",
+      "filieres": [
+        {
+          "name": "Sciences Commerciales",
+          "degreePrograms": [
+            {
+              "name": "Marketing",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Marketing des Services",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Commerce International et Logistique",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Finance et Commerce International",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Marketing des Services",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Marketing Hôtelier et Touristique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Sciences de Gestion",
+          "degreePrograms": [
+            {
+              "name": "Entrepreneuriat",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Management",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Management Financier",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Management",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Gestion Publique",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Management Financier",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "professional"
+            }
+          ]
+        },
+        {
+          "name": "Sciences Economiques",
+          "degreePrograms": [
+            {
+              "name": "Economie Quantitative",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Economie Monétaire et Bancaire",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Economie et Gestion des Entreprises",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Economie des Assurances",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Economie Quantitative",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Economie Internationale",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Economie et Gestion des Entreprises",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Sciences Financières et Comptabilité",
+          "degreePrograms": [
+            {
+              "name": "Comptabilité et Finance",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Comptabilité et Fiscalité",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Finance des Banques et des Assurances",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Comptabilité et Audit",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Comptabilité et Fiscalité Approfondie",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Finance et Assurances",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Finance et Banques",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Droit et Sciences Politiques",
+      "acronyme": "DSP",
+      "filieres": [
+        {
+          "name": "Droit",
+          "degreePrograms": [
+            {
+              "name": "Droit Public",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Droit Privé",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Droit Public",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Droit Privé",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Droit des Affaires",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Sciences Politiques",
+          "degreePrograms": [
+            {
+              "name": "Relations Internationales",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Organisations Politiques et Administratives",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Administration Locale",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Coopération Internationale",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Langue et Littérature Arabes",
+      "acronyme": "LLA",
+      "filieres": [
+        {
+          "name": "Etudes Critiques",
+          "degreePrograms": [
+            {
+              "name": "Critique et Méthodes",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Critique Moderne et Contemporaine",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Etudes Linguistiques",
+          "degreePrograms": [
+            {
+              "name": "Linguistique Générale",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Linguistique Générale",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Etudes Littéraires",
+          "degreePrograms": [
+            {
+              "name": "Littérature Arabe",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Littérature Arabe Ancienne",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lettres et Langues Etrangères",
+      "acronyme": "LLE",
+      "filieres": [
+        {
+          "name": "Langue Anglaise",
+          "degreePrograms": [
+            {
+              "name": "Langue Anglaise",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Littératures et Civilisations",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Sciences du Langage",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        },
+        {
+          "name": "Langue Française",
+          "degreePrograms": [
+            {
+              "name": "Langue Française",
+              "acronyme": null,
+              "cycle": "Licence",
+              "type": "academic"
+            },
+            {
+              "name": "Littératures et Civilisations",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Sciences du Langage",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            },
+            {
+              "name": "Didactique des Langues Etrangères",
+              "acronyme": null,
+              "cycle": "Master",
+              "type": "academic"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

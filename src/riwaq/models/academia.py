@@ -2,6 +2,7 @@
 from sqlmodel import SQLModel
 
 from .curriculum import *
+from .domains import *
 
 
 class UniversityBase(SQLModel):

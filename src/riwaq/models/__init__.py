@@ -1,4 +1,10 @@
 
+from .academia import *
+from .curriculum import *
+from .domains import *
+from .teaching import *
+from .pedagogy import *
+
 type Model = ( StudentBase
               | GroupBase
               | SectionBase

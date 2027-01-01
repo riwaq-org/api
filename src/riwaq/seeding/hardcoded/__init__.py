@@ -1,8 +1,8 @@
 
 from .domains import DOMAINS
-from .pedagogical_structure import PEDAGOGICAL_STRUCTURE_CFG
-from .semesters import SEMESTERS
-from .universities import UNIVERSITIES
+from .pedagogy import PEDAGOGICAL_STRUCTURE_CFG
+from .curriculum import SEMESTERS
+from .academia import UNIVERSITIES
 
 DEGREE_PROGRAMS = [
     {

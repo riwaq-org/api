@@ -1,9 +1,6 @@
 
-
 from sqlmodel import SQLModel
 
-
-# -------------- PEDAGOGICAL STRUCTURE --------------
 
 class StudentBase(SQLModel):
     surname: str

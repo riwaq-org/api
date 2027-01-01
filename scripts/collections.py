@@ -1,39 +1,39 @@
 
 from pydantic import BaseModel
 
-from riwaq.seeding.hardcoded import DEGREE_PROGRAMS
-from riwaq.seeding.factories import AcademicLevelFactory, DegreeProgramFactory
+from riwaq.seeding.hardcoded import DOMAINS, PEDAGOGICAL_STRUCTURE_CFG, DEGREE_PROGRAMS
+from riwaq.seeding.factories import AcademicLevelFactory, DomaineFactory
 
 import json
 
 
-with open("collections/degree_programs.json", "w") as f:
+with open("collections/domains.json", "w") as f:
     json.dump(
         {
             "meta": {
-                "collectionName": "degree_programs",
-                "aggregated": False,
-                "aggregatedBy": None,
+                "collectionName": "domains",
+                # "aggregated": False,
+                # "aggregatedBy": None,
             },
             "data": [
-                DegreeProgramFactory.build(**dp_data, factory_use_construct=False)
-                for dp_data in DEGREE_PROGRAMS
+                DomaineFactory.build(**domain, factory_use_construct=False)
+                for domain in DOMAINS
             ],
         },
         f,
         indent=2,
         ensure_ascii=False,
-        default=lambda o: o.model_dump() if isinstance(o, BaseModel) else str(o)  # pyright: ignore[reportAny]
+        default=lambda o: o.model_dump() if isinstance(o, BaseModel) else str(o)
     )
 
 
-with open("collections/pedagogical_structure.json", "w") as f:
+with open("collections/pedagogy.json", "w") as f:
     json.dump(
         {
             "meta": {
                 "collectionName": "academic_levels",
-                "aggregated": True,
-                "aggregatedBy": {"model": "Specialty", "field": "acronyme"},
+                # "aggregated": True,
+                # "aggregatedBy": {"model": "Specialty", "field": "acronyme"},
             },
             "data": {
                 prg["acronyme"]: AcademicLevelFactory.of_degreeProgram(prg["acronyme"])
@@ -43,5 +43,5 @@ with open("collections/pedagogical_structure.json", "w") as f:
         f,
         indent=2,
         ensure_ascii=False,
-        default=lambda o: o.model_dump() if isinstance(o, BaseModel) else str(o)  # pyright: ignore[reportAny]
+        default=lambda o: o.model_dump() if isinstance(o, BaseModel) else str(o)
     )

@@ -2,7 +2,7 @@
 
 from pydantic import BaseModel
 
-from riwaq.bases import Model
+from riwaq.models import Model
 
 class Aggregator(BaseModel):
     model: str
@@ -11,8 +11,8 @@ class Aggregator(BaseModel):
 
 class Meta(BaseModel):
     collectionName: str
-    aggregated: bool
-    aggregatedBy: Aggregator | None
+    # aggregated: bool
+    # aggregatedBy: Aggregator | None
 
 
 class SeedCollection(BaseModel):

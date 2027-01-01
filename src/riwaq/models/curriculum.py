@@ -1,9 +1,7 @@
 
 from sqlmodel import SQLModel
 
-
-# -------------- CURRICULUM STRUCTURE --------------
-
+from .domains import *
 
 class CourseBase(SQLModel):
     name: str
@@ -11,12 +9,12 @@ class CourseBase(SQLModel):
 
 
 # many-to-many relations
-# class CourseOfferingBase(SQLModel):
-#     num_td: int
-#     num_tp: int
-#     coef: int
-#
-#     course: CourseBase
+class CourseOfferingBase(SQLModel):
+    num_td: int
+    num_tp: int
+    coef: int
+
+    course: CourseBase
 
 
 class SemesterBase(SQLModel):
@@ -25,3 +23,9 @@ class SemesterBase(SQLModel):
     courses: list[CourseOfferingBase]
 
 
+# many-to-many relations
+class ProgramOfferingBase(SQLModel):
+    degreeProgram: DegreeProgramBase
+    recruitment: str # national, local
+
+    semesters: list[SemesterBase]

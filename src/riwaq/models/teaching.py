@@ -1,9 +1,6 @@
 
-from .pedagogical_structure import *
-from .curriculum_structure import *
-
-
-# -------------- TEACHING STRUCTURE --------------
+from .pedagogy import *
+from .curriculum import *
 
 
 class CourseTeacherBase(SQLModel):

@@ -4,7 +4,7 @@ from pydantic import ValidationError
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
-from riwaq.schema import SeedCollection
+from riwaq.api_schema import SeedCollection
 
 app = FastAPI()
 
